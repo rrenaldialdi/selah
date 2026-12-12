@@ -11,3 +11,8 @@ Open it once on your phone, add it to the home screen, and it works offline afte
 - Cross references: OpenBible.info, CC BY 4.0.
 - Some name meanings: Easton's Bible Dictionary (1897), public domain.
 - GLSL techniques informed by gokayfem/shader-skills (MIT).
+
+## Sound
+- Piano notes: Versilian Community Sample Library (sgossner/VCSL), CC0.
+- Fireplace by inchadney (CC0), Wind by felix.blume (CC0), Forest Rain by Corsica_S (CC BY), Thunderstorm by RHumphries (CC BY), all from Freesound via Muges/ambientsounds.
+- Forest by dobroide (CC BY); Creek and Night crickets by RHumphries (CC BY-SA 3.0); Beach (CC0), from redeclipse/sounds. Loops trimmed, crossfaded and re-encoded here.
